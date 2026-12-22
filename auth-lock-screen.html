@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-bs-theme="light">
+
+<!-- Mirrored from https://peekora.vercel.app/auth-lock-screen.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 20:33:43 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lock Screen | Peekora – Web Analytics &amp; AI Traffic Admin Dashboard</title>
+  <meta name="description" content="Peekora is a Bootstrap 5 web analytics admin dashboard that separates human, AI agent and bot traffic.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-mark.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&amp;family=DM+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+
+
+  <link id="pk-style" rel="stylesheet" href="assets/css/style.rtl.css" data-ltr="assets/css/style.css" data-rtl="assets/css/style.rtl.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body class="pk-blank">
+
+  <!-- Preloader -->
+  <div class="pk-preloader" aria-hidden="true">
+    <div class="pk-preloader__inner">
+      <img src="assets/images/logo-mark.svg" alt="">
+      <div class="pk-preloader__shadow"></div>
+      <span>Peekora</span>
+    </div>
+  </div>
+  <main class="pk-center">
+    <div class="pk-center__box" style="max-width: 420px;">
+      <div class="pk-card p-4">
+        <span class="pk-avatar pk-avatar--lg bg-yellow mx-auto mb-3" style="width: 88px; height: 88px; font-size: 1.8rem;">AM</span>
+        <h1 class="h3 fw-800 mb-1">Hi, Alex</h1>
+        <p class="text-soft mb-4">Your session was locked after 15 minutes. Enter your password to continue.</p>
+        <form class="text-start needs-validation" novalidate data-auth-form>
+          <div class="mb-3">
+            <label class="form-label" for="lpassword">Password</label>
+            <div class="pk-pass-toggle">
+              <input type="password" class="form-control" id="lpassword" placeholder="Your password" required minlength="8" autocomplete="current-password">
+              <button type="button" class="btn btn-ghost btn-icon btn-sm" data-pass-toggle aria-label="Show password"><i data-feather="eye"></i></button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg w-100"><i data-feather="unlock"></i> Unlock</button>
+        </form>
+        <p class="mt-4 mb-0 fs-sm">Not you? <a href="auth-login.html" class="fw-bold">Log in as someone else</a></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/feather/feather.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages/auth.js"></script>
+</body>
+
+<!-- Mirrored from https://peekora.vercel.app/auth-lock-screen.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 20:33:43 GMT -->
+</html>

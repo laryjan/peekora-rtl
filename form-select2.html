@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-bs-theme="light">
+
+<!-- Mirrored from https://peekora.vercel.app/form-select2.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 20:34:23 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Select2 | Peekora – Web Analytics &amp; AI Traffic Admin Dashboard</title>
+  <meta name="description" content="Peekora is a Bootstrap 5 web analytics admin dashboard that separates human, AI agent and bot traffic.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-mark.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&amp;family=DM+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+
+  <link rel="stylesheet" href="assets/vendor/select2/select2.min.css">
+  <link id="pk-style" rel="stylesheet" href="assets/css/style.rtl.css" data-ltr="assets/css/style.css" data-rtl="assets/css/style.rtl.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body class="">
+
+  <!-- Preloader -->
+  <div class="pk-preloader" aria-hidden="true">
+    <div class="pk-preloader__inner">
+      <img src="assets/images/logo-mark.svg" alt="">
+      <div class="pk-preloader__shadow"></div>
+      <span>Peekora</span>
+    </div>
+  </div>
+  <!-- ============================== SIDEBAR ============================== -->
+  <aside class="pk-sidebar" id="pkSidebar">
+    <div class="pk-sidebar__brand">
+      <a href="index-2.html" class="pk-logo"><img src="assets/images/logo-mark.svg" alt="Peekora logo"><span>Peekora</span></a>
+    </div>
+
+    <div class="pk-sidebar__body">
+      <ul class="pk-nav">
+        <li class="pk-nav__title">Main</li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navDashboards" role="button" aria-expanded="false" aria-controls="navDashboards">
+            <i data-feather="activity"></i><span class="pk-nav__label">Dashboards</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navDashboards" data-bs-parent=".pk-nav">
+            <li><a href="index-2.html">Analytics Overview</a></li>
+            <li><a href="dashboard-ai-traffic.html">AI Traffic</a></li>
+            <li><a href="dashboard-conversions.html">Conversions</a></li>
+          </ul>
+        </li>
+
+        <li class="pk-nav__title">Traffic</li>
+        <li><a class="pk-nav__link" href="visitors.html"><i data-feather="users"></i><span class="pk-nav__label">Visitors</span></a></li>
+        <li><a class="pk-nav__link" href="sessions.html"><i data-feather="list"></i><span class="pk-nav__label">Sessions</span></a></li>
+        <li><a class="pk-nav__link" href="session-replay.html"><i data-feather="play-circle"></i><span class="pk-nav__label">Session Replay</span></a></li>
+        <li><a class="pk-nav__link" href="live-visitors.html"><i data-feather="radio"></i><span class="pk-nav__label">Live Visitors</span><span class="badge bg-mint">12</span></a></li>
+
+        <li class="pk-nav__title">AI &amp; Bots</li>
+        <li><a class="pk-nav__link" href="agents.html"><i data-feather="cpu"></i><span class="pk-nav__label">AI Agents</span><span class="badge bg-peach">New</span></a></li>
+        <li><a class="pk-nav__link" href="bot-traffic.html"><i data-feather="shield"></i><span class="pk-nav__label">Bot Traffic</span></a></li>
+        <li><a class="pk-nav__link" href="detection-rules.html"><i data-feather="sliders"></i><span class="pk-nav__label">Detection Rules</span></a></li>
+
+        <li class="pk-nav__title">Reports</li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navReports" role="button" aria-expanded="false" aria-controls="navReports">
+            <i data-feather="bar-chart-2"></i><span class="pk-nav__label">Reports</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navReports" data-bs-parent=".pk-nav">
+            <li><a href="report-pages.html">Top Pages</a></li>
+            <li><a href="report-sources.html">Traffic Sources</a></li>
+            <li><a href="report-devices.html">Devices &amp; Browsers</a></li>
+            <li><a href="report-countries.html">Countries</a></li>
+            <li><a href="report-funnels.html">Funnels</a></li>
+            <li><a href="report-goals.html">Goals</a></li>
+            <li><a href="report-builder.html">Report Builder</a></li>
+          </ul>
+        </li>
+
+        <li class="pk-nav__title">Apps</li>
+        <li><a class="pk-nav__link" href="websites.html"><i data-feather="globe"></i><span class="pk-nav__label">Websites</span></a></li>
+        <li><a class="pk-nav__link" href="alerts.html"><i data-feather="bell"></i><span class="pk-nav__label">Alerts</span></a></li>
+        <li><a class="pk-nav__link" href="team.html"><i data-feather="user-plus"></i><span class="pk-nav__label">Team</span></a></li>
+        <li><a class="pk-nav__link" href="integrations.html"><i data-feather="grid"></i><span class="pk-nav__label">Integrations</span></a></li>
+        <li><a class="pk-nav__link" href="billing.html"><i data-feather="credit-card"></i><span class="pk-nav__label">Billing</span></a></li>
+
+        <li class="pk-nav__title">Pages</li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navAuthentication" role="button" aria-expanded="false" aria-controls="navAuthentication">
+            <i data-feather="lock"></i><span class="pk-nav__label">Authentication</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navAuthentication" data-bs-parent=".pk-nav">
+            <li><a href="auth-login.html">Login</a></li>
+            <li><a href="auth-register.html">Register</a></li>
+            <li><a href="auth-forgot-password.html">Forgot Password</a></li>
+            <li><a href="auth-lock-screen.html">Lock Screen</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navUtility" role="button" aria-expanded="false" aria-controls="navUtility">
+            <i data-feather="file"></i><span class="pk-nav__label">Utility</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navUtility" data-bs-parent=".pk-nav">
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="account-settings.html">Account Settings</a></li>
+            <li><a href="error-404.html">404 Error</a></li>
+            <li><a href="error-500.html">500 Error</a></li>
+            <li><a href="maintenance.html">Maintenance</a></li>
+            <li><a href="coming-soon.html">Coming Soon</a></li>
+          </ul>
+        </li>
+
+        <li class="pk-nav__title">Components</li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navBaseUi" role="button" aria-expanded="false" aria-controls="navBaseUi">
+            <i data-feather="box"></i><span class="pk-nav__label">Base UI</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navBaseUi" data-bs-parent=".pk-nav">
+            <li><a href="ui-accordion.html">Accordion</a></li>
+            <li><a href="ui-alerts.html">Alerts</a></li>
+            <li><a href="ui-avatars.html">Avatars</a></li>
+            <li><a href="ui-badges.html">Badges</a></li>
+            <li><a href="ui-breadcrumb.html">Breadcrumb</a></li>
+            <li><a href="ui-buttons.html">Buttons</a></li>
+            <li><a href="ui-button-group.html">Button Group</a></li>
+            <li><a href="ui-cards.html">Cards</a></li>
+            <li><a href="ui-carousel.html">Carousel</a></li>
+            <li><a href="ui-collapse.html">Collapse</a></li>
+            <li><a href="ui-dropdowns.html">Dropdowns</a></li>
+            <li><a href="ui-list-group.html">List Group</a></li>
+            <li><a href="ui-modals.html">Modals</a></li>
+            <li><a href="ui-offcanvas.html">Offcanvas</a></li>
+            <li><a href="ui-pagination.html">Pagination</a></li>
+            <li><a href="ui-placeholders.html">Placeholders</a></li>
+            <li><a href="ui-popovers.html">Popovers</a></li>
+            <li><a href="ui-progress.html">Progress</a></li>
+            <li><a href="ui-spinners.html">Spinners</a></li>
+            <li><a href="ui-tabs.html">Tabs &amp; Pills</a></li>
+            <li><a href="ui-toasts.html">Toasts</a></li>
+            <li><a href="ui-tooltips.html">Tooltips</a></li>
+            <li><a href="ui-video.html">Video Embed</a></li>
+            <li><a href="ui-typography.html">Typography</a></li>
+            <li><a href="ui-colors.html">Colors</a></li>
+            <li><a href="ui-borders.html">Borders &amp; Shadows</a></li>
+            <li><a href="ui-grid.html">Grid</a></li>
+            <li><a href="ui-utilities.html">Utilities</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navAdvancedUi" role="button" aria-expanded="false" aria-controls="navAdvancedUi">
+            <i data-feather="layers"></i><span class="pk-nav__label">Advanced UI</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navAdvancedUi" data-bs-parent=".pk-nav">
+            <li><a href="adv-sweetalert.html">SweetAlert2</a></li>
+            <li><a href="adv-toastify.html">Toast Notifications</a></li>
+            <li><a href="adv-swiper.html">Swiper Slider</a></li>
+            <li><a href="adv-lightbox.html">Lightbox</a></li>
+            <li><a href="adv-range-slider.html">Range Slider</a></li>
+            <li><a href="adv-rating.html">Star Rating</a></li>
+            <li><a href="adv-tour.html">Page Tour</a></li>
+            <li><a href="adv-sortable.html">Drag &amp; Drop</a></li>
+            <li><a href="adv-tree-view.html">Tree View</a></li>
+            <li><a href="adv-timeline.html">Timeline</a></li>
+            <li><a href="adv-ribbons.html">Ribbons</a></li>
+            <li><a href="adv-scrollbar.html">Scrollbar</a></li>
+            <li><a href="adv-clipboard.html">Clipboard</a></li>
+            <li><a href="adv-animations.html">Animations</a></li>
+            <li><a href="adv-cropper.html">Image Cropper</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navAiUiElements" role="button" aria-expanded="false" aria-controls="navAiUiElements">
+            <i data-feather="message-circle"></i><span class="pk-nav__label">AI UI Elements</span><span class="badge bg-peach">AI</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navAiUiElements" data-bs-parent=".pk-nav">
+            <li><a href="ai-ui.html">AI Components</a></li>
+            <li><a href="ai-chat.html">AI Chat</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navForms" role="button" aria-expanded="false" aria-controls="navForms">
+            <i data-feather="edit-3"></i><span class="pk-nav__label">Forms</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navForms" data-bs-parent=".pk-nav">
+            <li><a href="form-elements.html">Basic Elements</a></li>
+            <li><a href="form-layouts.html">Form Layouts</a></li>
+            <li><a href="form-input-groups.html">Input Groups</a></li>
+            <li><a href="form-checks.html">Checks &amp; Switches</a></li>
+            <li><a href="form-validation.html">Validation</a></li>
+            <li><a href="form-select2.html">Select2</a></li>
+            <li><a href="form-pickers.html">Pickers</a></li>
+            <li><a href="form-masks.html">Input Masks</a></li>
+            <li><a href="form-advanced.html">Advanced Inputs</a></li>
+            <li><a href="form-editors.html">Editors</a></li>
+            <li><a href="form-upload.html">File Upload</a></li>
+            <li><a href="form-wizard.html">Form Wizard</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navTables" role="button" aria-expanded="false" aria-controls="navTables">
+            <i data-feather="table"></i><span class="pk-nav__label">Tables</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navTables" data-bs-parent=".pk-nav">
+            <li><a href="tables-basic.html">Basic Tables</a></li>
+            <li><a href="tables-datatable.html">DataTables</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navCharts" role="button" aria-expanded="false" aria-controls="navCharts">
+            <i data-feather="pie-chart"></i><span class="pk-nav__label">Charts</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navCharts" data-bs-parent=".pk-nav">
+            <li><a href="charts-apex.html">ApexCharts</a></li>
+            <li><a href="charts-chartjs.html">Chart.js</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navIcons" role="button" aria-expanded="false" aria-controls="navIcons">
+            <i data-feather="feather"></i><span class="pk-nav__label">Icons</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navIcons" data-bs-parent=".pk-nav">
+            <li><a href="icons-feather.html">Feather</a></li>
+            <li><a href="icons-lucide.html">Lucide</a></li>
+            <li><a href="icons-bootstrap.html">Bootstrap Icons</a></li>
+            <li><a href="icons-remix.html">Remix Icons</a></li>
+            <li><a href="icons-tabler.html">Tabler Icons</a></li>
+            <li><a href="icons-phosphor.html">Phosphor</a></li>
+            <li><a href="icons-fontawesome.html">Font Awesome</a></li>
+            <li><a href="icons-flags.html">Flags</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navMaps" role="button" aria-expanded="false" aria-controls="navMaps">
+            <i data-feather="map"></i><span class="pk-nav__label">Maps</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navMaps" data-bs-parent=".pk-nav">
+            <li><a href="maps-vector.html">Vector Map</a></li>
+            <li><a href="maps-leaflet.html">Leaflet</a></li>
+          </ul>
+        </li>
+
+        <li class="pk-nav__title">Help</li>
+        <li><a class="pk-nav__link" href="documentation.html"><i data-feather="book-open"></i><span class="pk-nav__label">Documentation</span></a></li>
+
+      </ul>
+    </div>
+
+    <div class="pk-sidebar__footer">
+      <div class="pk-promo">
+        <img src="assets/images/mascots/research-agent.svg" alt="">
+        <h6>Agent alerts</h6>
+        <p class="mb-2">Get pinged when a new AI agent visits your checkout.</p>
+        <a href="alerts.html" class="btn btn-dark btn-sm w-100">Set up alerts</a>
+      </div>
+    </div>
+  </aside>
+  <div class="pk-backdrop"></div>
+
+  <!-- ============================== MAIN ============================== -->
+  <div class="pk-main">
+    <!-- Header -->
+    <header class="pk-header">
+      <div class="pk-header__inner">
+        <button class="btn btn-light btn-icon" type="button" data-pk-toggle="sidebar" aria-label="Toggle sidebar"><i data-feather="menu"></i></button>
+
+        <div class="pk-search d-none d-md-block">
+          <i data-feather="search"></i>
+          <input type="search" class="form-control" placeholder="Search sessions, pages, agents…" aria-label="Search">
+          <kbd>Ctrl K</kbd>
+        </div>
+
+        <div class="pk-header__actions">
+          <div class="dropdown d-none d-lg-block me-1">
+            <button class="pk-site-switch dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="pk-live"></span> acme-store.test
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><h6 class="dropdown-header">Your websites</h6></li>
+              <li><a class="dropdown-item active" href="#"><i data-feather="globe"></i> acme-store.test</a></li>
+              <li><a class="dropdown-item" href="#"><i data-feather="globe"></i> docs.example</a></li>
+              <li><a class="dropdown-item" href="#"><i data-feather="globe"></i> blog.example</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="websites.html"><i data-feather="plus"></i> Add website</a></li>
+            </ul>
+          </div>
+
+          <button class="btn btn-ghost btn-icon" type="button" data-pk-toggle="theme" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Light / Dark"><i data-feather="moon"></i></button>
+          <button class="btn btn-ghost btn-icon d-none d-sm-inline-flex" type="button" data-pk-toggle="fullscreen" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Fullscreen"><i data-feather="maximize"></i></button>
+
+          <div class="dropdown">
+            <button class="btn btn-ghost btn-icon position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Notifications">
+              <i data-feather="bell"></i><span class="pk-notif-dot"></span>
+            </button>
+            <div class="dropdown-menu dropdown-menu-end p-0" style="width: 330px;">
+              <div class="d-flex align-items-center justify-content-between px-3 py-2 border-bottom" style="border-color: var(--pk-line-soft) !important;">
+                <b class="font-heading">Notifications</b><a href="alerts.html" class="fs-sm text-soft">View all</a>
+              </div>
+              <ul class="pk-feed px-3 py-1">
+                <li><span class="pk-feed__ico is-agent"><i data-feather="cpu"></i></span><div><p><b>New agent</b> reached checkout</p><small>2 min ago</small></div></li>
+                <li><span class="pk-feed__ico is-bot"><i data-feather="shield"></i></span><div><p>Bot spike on <b>/products</b></p><small>18 min ago</small></div></li>
+                <li><span class="pk-feed__ico is-human"><i data-feather="user"></i></span><div><p>Weekly report is ready</p><small>1 h ago</small></div></li>
+              </ul>
+            </div>
+          </div>
+
+          <button class="btn btn-ghost btn-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#pkCustomizer" aria-controls="pkCustomizer" aria-label="Theme settings"><i data-feather="settings"></i></button>
+
+          <div class="dropdown ms-1">
+            <button class="btn p-0 border-0 shadow-none" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account menu">
+              <span class="pk-avatar">SG</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><h6 class="dropdown-header">Signed in as<br><b class="text-ink">alex@acme-store.test</b></h6></li>
+              <li><a class="dropdown-item" href="profile.html"><i data-feather="user"></i> Profile</a></li>
+              <li><a class="dropdown-item" href="account-settings.html"><i data-feather="settings"></i> Settings</a></li>
+              <li><a class="dropdown-item" href="billing.html"><i data-feather="credit-card"></i> Billing</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="auth-login.html"><i data-feather="log-out"></i> Log out</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <main class="pk-content">
+      <div class="pk-container">
+
+        <div class="pk-page-head">
+          <div>
+            <h1>Select2</h1>
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="form-elements.html">Forms</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Select2</li>
+              </ol>
+            </nav>
+          </div>
+          <div class="d-flex gap-2 flex-wrap"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Single select with search</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo20">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo20"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo20">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="w-100"><label class="form-label" for="s2a">Country</label>
+                <select class="pk-select2" id="s2a" data-placeholder="Choose a country"><option></option><option>Portugal</option><option>India</option><option>Germany</option><option>Japan</option><option>Canada</option><option>Brazil</option></select></div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;w-100&quot;&gt;&lt;label class=&quot;form-label&quot; for=&quot;s2a&quot;&gt;Country&lt;/label&gt;
+&lt;select class=&quot;pk-select2&quot; id=&quot;s2a&quot; data-placeholder=&quot;Choose a country&quot;&gt;&lt;option&gt;&lt;/option&gt;&lt;option&gt;Portugal&lt;/option&gt;&lt;option&gt;India&lt;/option&gt;&lt;option&gt;Germany&lt;/option&gt;&lt;option&gt;Japan&lt;/option&gt;&lt;option&gt;Canada&lt;/option&gt;&lt;option&gt;Brazil&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Multiple</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo21">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo21"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo21">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="w-100"><label class="form-label" for="s2b">Agents to track</label>
+                <select class="pk-select2" id="s2b" multiple data-placeholder="Pick agents"><option selected>Chat Assistant</option><option selected>Browser Assistant</option><option>Research Agent</option><option>Shopping Agent</option><option>Unnamed</option></select></div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;w-100&quot;&gt;&lt;label class=&quot;form-label&quot; for=&quot;s2b&quot;&gt;Agents to track&lt;/label&gt;
+&lt;select class=&quot;pk-select2&quot; id=&quot;s2b&quot; multiple data-placeholder=&quot;Pick agents&quot;&gt;&lt;option selected&gt;Chat Assistant&lt;/option&gt;&lt;option selected&gt;Browser Assistant&lt;/option&gt;&lt;option&gt;Research Agent&lt;/option&gt;&lt;option&gt;Shopping Agent&lt;/option&gt;&lt;option&gt;Unnamed&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Option groups</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo22">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo22"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo22">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="w-100"><label class="form-label" for="s2c">Page</label>
+                <select class="pk-select2" id="s2c"><optgroup label="Shop"><option>/products</option><option>/cart/checkout</option></optgroup><optgroup label="Help"><option>/help/shipping</option><option>/help/returns</option></optgroup></select></div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;w-100&quot;&gt;&lt;label class=&quot;form-label&quot; for=&quot;s2c&quot;&gt;Page&lt;/label&gt;
+&lt;select class=&quot;pk-select2&quot; id=&quot;s2c&quot;&gt;&lt;optgroup label=&quot;Shop&quot;&gt;&lt;option&gt;/products&lt;/option&gt;&lt;option&gt;/cart/checkout&lt;/option&gt;&lt;/optgroup&gt;&lt;optgroup label=&quot;Help&quot;&gt;&lt;option&gt;/help/shipping&lt;/option&gt;&lt;option&gt;/help/returns&lt;/option&gt;&lt;/optgroup&gt;&lt;/select&gt;&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Tags (create your own)</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo23">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo23"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo23">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="w-100"><label class="form-label" for="s2d">Labels</label>
+                <select class="pk-select2" id="s2d" multiple data-tags="true" data-placeholder="Type and press enter"><option selected>vip</option><option>returning</option></select></div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;w-100&quot;&gt;&lt;label class=&quot;form-label&quot; for=&quot;s2d&quot;&gt;Labels&lt;/label&gt;
+&lt;select class=&quot;pk-select2&quot; id=&quot;s2d&quot; multiple data-tags=&quot;true&quot; data-placeholder=&quot;Type and press enter&quot;&gt;&lt;option selected&gt;vip&lt;/option&gt;&lt;option&gt;returning&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">With images</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo24">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo24"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo24">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="w-100"><label class="form-label" for="s2e">Agent</label>
+                <select class="pk-select2" id="s2e" data-images="true"><option value="chat-assistant">Chat Assistant</option><option value="browser-assistant">Browser Assistant</option><option value="research-agent">Research Agent</option><option value="shopping-agent">Shopping Agent</option></select></div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;w-100&quot;&gt;&lt;label class=&quot;form-label&quot; for=&quot;s2e&quot;&gt;Agent&lt;/label&gt;
+&lt;select class=&quot;pk-select2&quot; id=&quot;s2e&quot; data-images=&quot;true&quot;&gt;&lt;option value=&quot;chat-assistant&quot;&gt;Chat Assistant&lt;/option&gt;&lt;option value=&quot;browser-assistant&quot;&gt;Browser Assistant&lt;/option&gt;&lt;option value=&quot;research-agent&quot;&gt;Research Agent&lt;/option&gt;&lt;option value=&quot;shopping-agent&quot;&gt;Shopping Agent&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Limit & disabled</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo25">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo25"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo25">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="w-100 d-grid gap-3">
+                  <div><label class="form-label" for="s2f">Pick up to 2</label><select class="pk-select2" id="s2f" multiple data-max="2" data-placeholder="Max 2"><option>Email</option><option>Chat</option><option>Webhook</option><option>SMS</option></select></div>
+                  <div><label class="form-label" for="s2g">Disabled</label><select class="pk-select2" id="s2g" disabled><option>Locked option</option></select></div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;w-100 d-grid gap-3&quot;&gt;
+  &lt;div&gt;&lt;label class=&quot;form-label&quot; for=&quot;s2f&quot;&gt;Pick up to 2&lt;/label&gt;&lt;select class=&quot;pk-select2&quot; id=&quot;s2f&quot; multiple data-max=&quot;2&quot; data-placeholder=&quot;Max 2&quot;&gt;&lt;option&gt;Email&lt;/option&gt;&lt;option&gt;Chat&lt;/option&gt;&lt;option&gt;Webhook&lt;/option&gt;&lt;option&gt;SMS&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+  &lt;div&gt;&lt;label class=&quot;form-label&quot; for=&quot;s2g&quot;&gt;Disabled&lt;/label&gt;&lt;select class=&quot;pk-select2&quot; id=&quot;s2g&quot; disabled&gt;&lt;option&gt;Locked option&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Remote data (simulated AJAX)</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo26">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo26"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo26">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="w-100"><label class="form-label" for="s2h">Search sessions</label>
+                <select class="pk-select2" id="s2h" data-ajax-demo="true" data-placeholder="Type 2+ letters"></select></div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;w-100&quot;&gt;&lt;label class=&quot;form-label&quot; for=&quot;s2h&quot;&gt;Search sessions&lt;/label&gt;
+&lt;select class=&quot;pk-select2&quot; id=&quot;s2h&quot; data-ajax-demo=&quot;true&quot; data-placeholder=&quot;Type 2+ letters&quot;&gt;&lt;/select&gt;&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pk-footer">
+      <div class="pk-footer__inner">
+        <span>© <span data-year></span> Peekora. All rights reserved.</span>
+        <span>Made with ♥ by <a href="#">KPSTechZone07</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating customizer button -->
+  <button class="btn btn-primary pk-cz-toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#pkCustomizer" aria-controls="pkCustomizer" aria-label="Open theme customizer"><i data-feather="settings"></i></button>
+
+  <!-- ============================== THEME CUSTOMIZER ============================== -->
+  <div class="offcanvas offcanvas-end pk-customizer" tabindex="-1" id="pkCustomizer" aria-labelledby="pkCustomizerLabel">
+    <div class="offcanvas-header">
+      <div>
+        <h5 id="pkCustomizerLabel">Theme Customizer</h5>
+        <p>Changes are saved in this browser.</p>
+      </div>
+      <button type="button" class="btn btn-light btn-icon btn-sm" data-bs-dismiss="offcanvas" aria-label="Close"><i data-feather="x"></i></button>
+    </div>
+
+    <div class="offcanvas-body">
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Color mode</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-theme" data-setting="theme" value="light"><span><i data-feather="sun"></i>Light</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-theme" data-setting="theme" value="dark"><span><i data-feather="moon"></i>Dark</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Font family</div>
+        <div class="pk-cz-options pk-cz-options--3">
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="bricolage"><span><b class="pk-cz-font-sample" style="font-family: 'Bricolage Grotesque'">Aa</b><span class="pk-cz-font-name">Bricolage</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="outfit"><span><b class="pk-cz-font-sample" style="font-family: 'Outfit'">Aa</b><span class="pk-cz-font-name">Outfit</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="poppins"><span><b class="pk-cz-font-sample" style="font-family: 'Poppins'">Aa</b><span class="pk-cz-font-name">Poppins</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="nunito"><span><b class="pk-cz-font-sample" style="font-family: 'Nunito'">Aa</b><span class="pk-cz-font-name">Nunito</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="fredoka"><span><b class="pk-cz-font-sample" style="font-family: 'Fredoka'">Aa</b><span class="pk-cz-font-name">Fredoka</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="space"><span><b class="pk-cz-font-sample" style="font-family: 'Space Grotesk'">Aa</b><span class="pk-cz-font-name">Space</span></span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Font size</div>
+        <div class="pk-cz-options pk-cz-options--3">
+          <label class="pk-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="14"><span>Small</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="15"><span>Default</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="16"><span>Large</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Primary color</div>
+        <div class="pk-cz-options pk-cz-options--colors">
+          <label class="pk-cz-option pk-cz-swatch" title="Orange"><input type="radio" name="cz-primary" data-setting="primary" value="orange"><span><i style="background:#F26A3D"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Pink"><input type="radio" name="cz-primary" data-setting="primary" value="pink"><span><i style="background:#FF5C8A"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Yellow"><input type="radio" name="cz-primary" data-setting="primary" value="yellow"><span><i style="background:#FFC83D"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Green"><input type="radio" name="cz-primary" data-setting="primary" value="green"><span><i style="background:#3CC57A"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Blue"><input type="radio" name="cz-primary" data-setting="primary" value="blue"><span><i style="background:#5B8FF0"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Purple"><input type="radio" name="cz-primary" data-setting="primary" value="purple"><span><i style="background:#A57CFF"></i></span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Direction</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-dir" data-setting="dir" value="ltr"><span><i data-feather="align-left"></i>LTR</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-dir" data-setting="dir" value="rtl"><span><i data-feather="align-right"></i>RTL</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Border thickness</div>
+        <div class="pk-cz-options pk-cz-options--3">
+          <label class="pk-cz-option"><input type="radio" name="cz-border" data-setting="border" value="1"><span>Thin</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-border" data-setting="border" value="2"><span>Regular</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-border" data-setting="border" value="3"><span>Bold</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Offset shadow</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-shadow" data-setting="shadow" value="on"><span>On</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-shadow" data-setting="shadow" value="off"><span>Off</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Corner radius</div>
+        <div class="pk-cz-options pk-cz-options--3">
+          <label class="pk-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="sharp"><span>Sharp</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="soft"><span>Soft</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="round"><span>Round</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Sidebar color</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-sidebar" data-setting="sidebar" value="light"><span>Light</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-sidebar" data-setting="sidebar" value="dark"><span>Dark</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Sidebar size</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-sidebar-size" data-setting="sidebarSize" value="full"><span>Full</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-sidebar-size" data-setting="sidebarSize" value="compact"><span>Compact</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Layout width</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-layout" data-setting="layout" value="fluid"><span>Fluid</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-layout" data-setting="layout" value="boxed"><span>Boxed</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="offcanvas-footer">
+      <button type="button" class="btn btn-light" data-pk-reset><i data-feather="rotate-ccw"></i> Reset</button>
+      <button type="button" class="btn btn-dark" data-bs-dismiss="offcanvas">Done</button>
+    </div>
+  </div>
+  <!-- Scripts -->
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/feather/feather.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/select2/select2.min.js"></script>
+  <script src="assets/vendor/prismjs/prism.js"></script>
+  <script src="assets/js/pages/ui-demo.js"></script>
+  <script src="assets/js/pages/forms.js"></script>
+</body>
+
+<!-- Mirrored from https://peekora.vercel.app/form-select2.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 20:34:26 GMT -->
+</html>

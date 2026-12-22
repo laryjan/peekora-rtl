@@ -1,0 +1,45 @@
+/**
+ * Peekora – ApexCharts showcase page.
+ */
+(function () {
+  'use strict';
+  var P = window.Peekora;
+  if (!P || !P.chart) return;
+  var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var stroke = function (t) { return { show: true, width: Math.max(1, t.bw - .5), colors: [t.line] }; };
+  var H = 300;
+
+  P.chart('#apex-line', function (t) { return { chart: { type: 'line', height: H }, series: [{ name: 'Humans', data: P.wave(12, 60, 10, 1) }, { name: 'Agents', data: P.wave(12, 18, 6, 3).map(function (v, i) { return v + i * 2; }) }], colors: [t.human, t.agent], stroke: { curve: 'smooth', width: 3 }, markers: { size: 4, strokeColors: t.line, strokeWidth: 2 }, xaxis: { categories: months }, legend: { show: true, position: 'top' } }; });
+  P.chart('#apex-area', function (t) { return { chart: { type: 'area', height: H }, series: [{ name: 'Visits', data: P.wave(12, 120, 20, 2) }], colors: [t.primary], stroke: { curve: 'smooth', width: 3 }, fill: { type: 'gradient', gradient: { shadeIntensity: 0, opacityFrom: .4, opacityTo: 0 } }, xaxis: { categories: months } }; });
+  P.chart('#apex-column', function (t) { return { chart: { type: 'bar', height: H }, series: [{ name: 'Humans', data: P.wave(6, 50, 10, 1) }, { name: 'Agents', data: P.wave(6, 20, 6, 4) }], colors: [t.human, t.agent], stroke: stroke(t), plotOptions: { bar: { columnWidth: '55%', borderRadius: 5, borderRadiusApplication: 'end' } }, xaxis: { categories: months.slice(0, 6) }, legend: { show: true, position: 'top' } }; });
+  P.chart('#apex-stacked', function (t) { return { chart: { type: 'bar', height: H, stacked: true }, series: [{ name: 'Humans', data: P.wave(6, 50, 10, 2) }, { name: 'Agents', data: P.wave(6, 20, 6, 5) }, { name: 'Bots', data: P.wave(6, 10, 3, 7) }], colors: [t.human, t.agent, t.bot], stroke: stroke(t), plotOptions: { bar: { columnWidth: '50%', borderRadius: 5, borderRadiusApplication: 'end', borderRadiusWhenStacked: 'last' } }, xaxis: { categories: months.slice(0, 6) }, legend: { show: true, position: 'top' } }; });
+  P.chart('#apex-bar', function (t) { return { chart: { type: 'bar', height: H }, series: [{ name: 'Sessions', data: [84, 71, 52, 33, 21, 14] }], colors: [t.agent], stroke: stroke(t), plotOptions: { bar: { horizontal: true, barHeight: '55%', borderRadius: 5, borderRadiusApplication: 'end' } }, xaxis: { categories: ['Chat', 'Browser', 'Unnamed', 'Research', 'Shopping', 'Test Runner'] } }; });
+  P.chart('#apex-mixed', function (t) { return { chart: { type: 'line', height: H }, series: [{ name: 'Orders', type: 'column', data: P.wave(12, 60, 12, 1) }, { name: 'Conv. %', type: 'line', data: P.wave(12, 3, 1, 4) }], colors: [t.human, t.primary], stroke: { width: [Math.max(1, t.bw - .5), 3], colors: [t.line, t.primary], curve: 'smooth' }, plotOptions: { bar: { columnWidth: '50%', borderRadius: 4, borderRadiusApplication: 'end' } }, xaxis: { categories: months }, yaxis: [{ title: { text: 'Orders' } }, { opposite: true, title: { text: 'Conv. %' } }], legend: { show: true, position: 'top' } }; });
+  P.chart('#apex-pie', function (t) { return { chart: { type: 'pie', height: H }, series: [70, 22, 8], labels: ['Humans', 'Agents', 'Bots'], colors: [t.human, t.agent, t.bot], stroke: { width: t.bw, colors: [t.line] }, legend: { show: true, position: 'bottom' }, dataLabels: { enabled: true, style: { fontWeight: 800 }, dropShadow: { enabled: false } } }; });
+  P.chart('#apex-donut', function (t) { return { chart: { type: 'donut', height: H }, series: [44, 28, 18, 10], labels: ['Direct', 'Search', 'AI assistants', 'Social'], colors: [t.bot, t.human, t.agent, t.primary], stroke: { width: t.bw, colors: [t.line] }, legend: { show: true, position: 'bottom' }, plotOptions: { pie: { donut: { size: '62%', labels: { show: true, total: { show: true, label: 'Visits', color: t.soft }, value: { color: t.ink, fontWeight: 800 } } } } } }; });
+  P.chart('#apex-radial', function (t) { return { chart: { type: 'radialBar', height: H + 20 }, series: [81, 64, 47], labels: ['Orders', 'Sign-ups', 'Newsletter'], colors: [t.primary, t.human, t.agent], plotOptions: { radialBar: { hollow: { size: '30%' }, track: { background: t.bg2 }, dataLabels: { name: { color: t.ink }, value: { color: t.ink, fontWeight: 800 } } } }, legend: { show: true, position: 'bottom' } }; });
+  P.chart('#apex-radar', function (t) { return { chart: { type: 'radar', height: H + 20 }, series: [{ name: 'Humans', data: [80, 50, 30, 40, 100, 20] }, { name: 'Agents', data: [20, 90, 80, 70, 30, 80] }], colors: [t.human, t.agent], stroke: { width: 2 }, fill: { opacity: .2 }, markers: { size: 3 }, xaxis: { categories: ['Scroll', 'Speed', 'Precision', 'Forms', 'Reading', 'Checkout'] }, legend: { show: true, position: 'top' }, plotOptions: { radar: { polygons: { strokeColors: t.lineSoft, connectorColors: t.lineSoft, fill: { colors: [t.surface, t.bg2] } } } } }; });
+  P.chart('#apex-polar', function (t) { return { chart: { type: 'polarArea', height: H + 20 }, series: [42, 31, 22, 18, 12], labels: ['Desktop', 'Mobile', 'Tablet', 'TV', 'Other'], colors: [t.human, t.primary, t.agent, t.yellow, t.bot], stroke: { colors: [t.line] }, fill: { opacity: .85 }, legend: { show: true, position: 'bottom' }, plotOptions: { polarArea: { rings: { strokeColor: t.lineSoft }, spokes: { connectorColors: t.lineSoft } } } }; });
+  P.chart('#apex-heatmap', function (t) {
+    var days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    return { chart: { type: 'heatmap', height: H }, series: days.map(function (d, i) { return { name: d, data: ['00', '04', '08', '12', '16', '20'].map(function (h, j) { return { x: h + 'h', y: Math.round(10 + Math.sin(i + j) * 8 + j * 3) }; }) }; }), colors: [t.agent], stroke: { width: 3, colors: [t.surface] }, plotOptions: { heatmap: { radius: 6 } } };
+  });
+  P.chart('#apex-scatter', function (t) {
+    var pts = function (n, x, y) { var o = []; for (var i = 0; i < n; i++) o.push([+(x + Math.sin(i * 1.7) * 3 + i * .1).toFixed(1), +(y + Math.cos(i * 1.3) * 2).toFixed(1)]); return o; };
+    return { chart: { type: 'scatter', height: H, zoom: { enabled: false } }, series: [{ name: 'Humans', data: pts(30, 6, 3) }, { name: 'Agents', data: pts(30, 2, 7) }], colors: [t.human, t.agent], markers: { size: 7, strokeColors: t.line, strokeWidth: 1.5 }, xaxis: { tickAmount: 6, title: { text: 'Minutes on site' } }, yaxis: { title: { text: 'Pages' } }, legend: { show: true, position: 'top' } };
+  });
+  P.chart('#apex-bubble', function (t) {
+    var b = function (n, s) { var o = []; for (var i = 0; i < n; i++) o.push([10 + i * 6 + s, Math.round(20 + Math.sin(i + s) * 15), Math.round(10 + Math.abs(Math.cos(i * s)) * 30)]); return o; };
+    return { chart: { type: 'bubble', height: H }, series: [{ name: 'Humans', data: b(8, 1) }, { name: 'Agents', data: b(8, 3) }], colors: [t.human, t.agent], fill: { opacity: .8 }, stroke: { width: 1.5, colors: [t.line] }, xaxis: { tickAmount: 8 }, legend: { show: true, position: 'top' } };
+  });
+  P.chart('#apex-boxplot', function (t) { return { chart: { type: 'boxPlot', height: H }, series: [{ name: 'Session length', data: [{ x: 'Humans', y: [20, 60, 120, 220, 480] }, { x: 'Agents', y: [15, 40, 70, 110, 200] }, { x: 'Bots', y: [1, 2, 3, 6, 12] }] }], plotOptions: { boxPlot: { colors: { upper: t.human, lower: t.agent } } }, stroke: { colors: [t.line] } }; });
+  P.chart('#apex-treemap', function (t) { return { chart: { type: 'treemap', height: H }, series: [{ data: [{ x: '/products', y: 3540 }, { x: '/', y: 4120 }, { x: '/cart', y: 1680 }, { x: '/pricing', y: 1402 }, { x: '/blog', y: 802 }, { x: '/help', y: 921 }, { x: '/about', y: 388 }] }], colors: [t.human, t.agent, t.primary, t.yellow, t.bot, t.green, t.ink], plotOptions: { treemap: { distributed: true, enableShades: false } }, stroke: { width: t.bw + 1, colors: [t.surface] }, dataLabels: { enabled: true, style: { fontWeight: 800 } } }; });
+  P.chart('#apex-candle', function (t) {
+    var d = [], o = 50;
+    for (var i = 0; i < 24; i++) { var c = o + Math.sin(i) * 6 + (i % 3 - 1) * 2; d.push({ x: new Date(2026, 10, i + 1).getTime(), y: [o, Math.max(o, c) + 3, Math.min(o, c) - 3, c].map(function (v) { return +v.toFixed(1); }) }); o = c; }
+    return { chart: { type: 'candlestick', height: H }, series: [{ name: 'Daily visits (k)', data: d }], xaxis: { type: 'datetime' }, plotOptions: { candlestick: { colors: { upward: t.human, downward: t.primary }, wick: { useFillColor: true } } } };
+  });
+  ['human', 'agent', 'primary', 'bot'].forEach(function (c, i) {
+    P.chart('#apex-spark-' + i, function (t) { return { chart: { type: i % 2 ? 'bar' : 'area', height: 50, sparkline: { enabled: true } }, series: [{ name: 'Value', data: P.wave(12, 20, 6, i + 1) }], colors: [t[c]], stroke: i % 2 ? { width: 0 } : { curve: 'smooth', width: 2.5 }, fill: i % 2 ? { opacity: 1 } : { type: 'gradient', gradient: { shadeIntensity: 0, opacityFrom: .35, opacityTo: 0 } }, plotOptions: { bar: { columnWidth: '60%', borderRadius: 2 } }, tooltip: { enabled: false } }; });
+  });
+})();

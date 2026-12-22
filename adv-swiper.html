@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-bs-theme="light">
+
+<!-- Mirrored from https://peekora.vercel.app/adv-swiper.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 20:34:01 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swiper Slider | Peekora – Web Analytics &amp; AI Traffic Admin Dashboard</title>
+  <meta name="description" content="Peekora is a Bootstrap 5 web analytics admin dashboard that separates human, AI agent and bot traffic.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-mark.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&amp;family=DM+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+
+  <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+  <link id="pk-style" rel="stylesheet" href="assets/css/style.rtl.css" data-ltr="assets/css/style.css" data-rtl="assets/css/style.rtl.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body class="">
+
+  <!-- Preloader -->
+  <div class="pk-preloader" aria-hidden="true">
+    <div class="pk-preloader__inner">
+      <img src="assets/images/logo-mark.svg" alt="">
+      <div class="pk-preloader__shadow"></div>
+      <span>Peekora</span>
+    </div>
+  </div>
+  <!-- ============================== SIDEBAR ============================== -->
+  <aside class="pk-sidebar" id="pkSidebar">
+    <div class="pk-sidebar__brand">
+      <a href="index-2.html" class="pk-logo"><img src="assets/images/logo-mark.svg" alt="Peekora logo"><span>Peekora</span></a>
+    </div>
+
+    <div class="pk-sidebar__body">
+      <ul class="pk-nav">
+        <li class="pk-nav__title">Main</li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navDashboards" role="button" aria-expanded="false" aria-controls="navDashboards">
+            <i data-feather="activity"></i><span class="pk-nav__label">Dashboards</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navDashboards" data-bs-parent=".pk-nav">
+            <li><a href="index-2.html">Analytics Overview</a></li>
+            <li><a href="dashboard-ai-traffic.html">AI Traffic</a></li>
+            <li><a href="dashboard-conversions.html">Conversions</a></li>
+          </ul>
+        </li>
+
+        <li class="pk-nav__title">Traffic</li>
+        <li><a class="pk-nav__link" href="visitors.html"><i data-feather="users"></i><span class="pk-nav__label">Visitors</span></a></li>
+        <li><a class="pk-nav__link" href="sessions.html"><i data-feather="list"></i><span class="pk-nav__label">Sessions</span></a></li>
+        <li><a class="pk-nav__link" href="session-replay.html"><i data-feather="play-circle"></i><span class="pk-nav__label">Session Replay</span></a></li>
+        <li><a class="pk-nav__link" href="live-visitors.html"><i data-feather="radio"></i><span class="pk-nav__label">Live Visitors</span><span class="badge bg-mint">12</span></a></li>
+
+        <li class="pk-nav__title">AI &amp; Bots</li>
+        <li><a class="pk-nav__link" href="agents.html"><i data-feather="cpu"></i><span class="pk-nav__label">AI Agents</span><span class="badge bg-peach">New</span></a></li>
+        <li><a class="pk-nav__link" href="bot-traffic.html"><i data-feather="shield"></i><span class="pk-nav__label">Bot Traffic</span></a></li>
+        <li><a class="pk-nav__link" href="detection-rules.html"><i data-feather="sliders"></i><span class="pk-nav__label">Detection Rules</span></a></li>
+
+        <li class="pk-nav__title">Reports</li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navReports" role="button" aria-expanded="false" aria-controls="navReports">
+            <i data-feather="bar-chart-2"></i><span class="pk-nav__label">Reports</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navReports" data-bs-parent=".pk-nav">
+            <li><a href="report-pages.html">Top Pages</a></li>
+            <li><a href="report-sources.html">Traffic Sources</a></li>
+            <li><a href="report-devices.html">Devices &amp; Browsers</a></li>
+            <li><a href="report-countries.html">Countries</a></li>
+            <li><a href="report-funnels.html">Funnels</a></li>
+            <li><a href="report-goals.html">Goals</a></li>
+            <li><a href="report-builder.html">Report Builder</a></li>
+          </ul>
+        </li>
+
+        <li class="pk-nav__title">Apps</li>
+        <li><a class="pk-nav__link" href="websites.html"><i data-feather="globe"></i><span class="pk-nav__label">Websites</span></a></li>
+        <li><a class="pk-nav__link" href="alerts.html"><i data-feather="bell"></i><span class="pk-nav__label">Alerts</span></a></li>
+        <li><a class="pk-nav__link" href="team.html"><i data-feather="user-plus"></i><span class="pk-nav__label">Team</span></a></li>
+        <li><a class="pk-nav__link" href="integrations.html"><i data-feather="grid"></i><span class="pk-nav__label">Integrations</span></a></li>
+        <li><a class="pk-nav__link" href="billing.html"><i data-feather="credit-card"></i><span class="pk-nav__label">Billing</span></a></li>
+
+        <li class="pk-nav__title">Pages</li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navAuthentication" role="button" aria-expanded="false" aria-controls="navAuthentication">
+            <i data-feather="lock"></i><span class="pk-nav__label">Authentication</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navAuthentication" data-bs-parent=".pk-nav">
+            <li><a href="auth-login.html">Login</a></li>
+            <li><a href="auth-register.html">Register</a></li>
+            <li><a href="auth-forgot-password.html">Forgot Password</a></li>
+            <li><a href="auth-lock-screen.html">Lock Screen</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navUtility" role="button" aria-expanded="false" aria-controls="navUtility">
+            <i data-feather="file"></i><span class="pk-nav__label">Utility</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navUtility" data-bs-parent=".pk-nav">
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="account-settings.html">Account Settings</a></li>
+            <li><a href="error-404.html">404 Error</a></li>
+            <li><a href="error-500.html">500 Error</a></li>
+            <li><a href="maintenance.html">Maintenance</a></li>
+            <li><a href="coming-soon.html">Coming Soon</a></li>
+          </ul>
+        </li>
+
+        <li class="pk-nav__title">Components</li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navBaseUi" role="button" aria-expanded="false" aria-controls="navBaseUi">
+            <i data-feather="box"></i><span class="pk-nav__label">Base UI</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navBaseUi" data-bs-parent=".pk-nav">
+            <li><a href="ui-accordion.html">Accordion</a></li>
+            <li><a href="ui-alerts.html">Alerts</a></li>
+            <li><a href="ui-avatars.html">Avatars</a></li>
+            <li><a href="ui-badges.html">Badges</a></li>
+            <li><a href="ui-breadcrumb.html">Breadcrumb</a></li>
+            <li><a href="ui-buttons.html">Buttons</a></li>
+            <li><a href="ui-button-group.html">Button Group</a></li>
+            <li><a href="ui-cards.html">Cards</a></li>
+            <li><a href="ui-carousel.html">Carousel</a></li>
+            <li><a href="ui-collapse.html">Collapse</a></li>
+            <li><a href="ui-dropdowns.html">Dropdowns</a></li>
+            <li><a href="ui-list-group.html">List Group</a></li>
+            <li><a href="ui-modals.html">Modals</a></li>
+            <li><a href="ui-offcanvas.html">Offcanvas</a></li>
+            <li><a href="ui-pagination.html">Pagination</a></li>
+            <li><a href="ui-placeholders.html">Placeholders</a></li>
+            <li><a href="ui-popovers.html">Popovers</a></li>
+            <li><a href="ui-progress.html">Progress</a></li>
+            <li><a href="ui-spinners.html">Spinners</a></li>
+            <li><a href="ui-tabs.html">Tabs &amp; Pills</a></li>
+            <li><a href="ui-toasts.html">Toasts</a></li>
+            <li><a href="ui-tooltips.html">Tooltips</a></li>
+            <li><a href="ui-video.html">Video Embed</a></li>
+            <li><a href="ui-typography.html">Typography</a></li>
+            <li><a href="ui-colors.html">Colors</a></li>
+            <li><a href="ui-borders.html">Borders &amp; Shadows</a></li>
+            <li><a href="ui-grid.html">Grid</a></li>
+            <li><a href="ui-utilities.html">Utilities</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navAdvancedUi" role="button" aria-expanded="false" aria-controls="navAdvancedUi">
+            <i data-feather="layers"></i><span class="pk-nav__label">Advanced UI</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navAdvancedUi" data-bs-parent=".pk-nav">
+            <li><a href="adv-sweetalert.html">SweetAlert2</a></li>
+            <li><a href="adv-toastify.html">Toast Notifications</a></li>
+            <li><a href="adv-swiper.html">Swiper Slider</a></li>
+            <li><a href="adv-lightbox.html">Lightbox</a></li>
+            <li><a href="adv-range-slider.html">Range Slider</a></li>
+            <li><a href="adv-rating.html">Star Rating</a></li>
+            <li><a href="adv-tour.html">Page Tour</a></li>
+            <li><a href="adv-sortable.html">Drag &amp; Drop</a></li>
+            <li><a href="adv-tree-view.html">Tree View</a></li>
+            <li><a href="adv-timeline.html">Timeline</a></li>
+            <li><a href="adv-ribbons.html">Ribbons</a></li>
+            <li><a href="adv-scrollbar.html">Scrollbar</a></li>
+            <li><a href="adv-clipboard.html">Clipboard</a></li>
+            <li><a href="adv-animations.html">Animations</a></li>
+            <li><a href="adv-cropper.html">Image Cropper</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navAiUiElements" role="button" aria-expanded="false" aria-controls="navAiUiElements">
+            <i data-feather="message-circle"></i><span class="pk-nav__label">AI UI Elements</span><span class="badge bg-peach">AI</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navAiUiElements" data-bs-parent=".pk-nav">
+            <li><a href="ai-ui.html">AI Components</a></li>
+            <li><a href="ai-chat.html">AI Chat</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navForms" role="button" aria-expanded="false" aria-controls="navForms">
+            <i data-feather="edit-3"></i><span class="pk-nav__label">Forms</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navForms" data-bs-parent=".pk-nav">
+            <li><a href="form-elements.html">Basic Elements</a></li>
+            <li><a href="form-layouts.html">Form Layouts</a></li>
+            <li><a href="form-input-groups.html">Input Groups</a></li>
+            <li><a href="form-checks.html">Checks &amp; Switches</a></li>
+            <li><a href="form-validation.html">Validation</a></li>
+            <li><a href="form-select2.html">Select2</a></li>
+            <li><a href="form-pickers.html">Pickers</a></li>
+            <li><a href="form-masks.html">Input Masks</a></li>
+            <li><a href="form-advanced.html">Advanced Inputs</a></li>
+            <li><a href="form-editors.html">Editors</a></li>
+            <li><a href="form-upload.html">File Upload</a></li>
+            <li><a href="form-wizard.html">Form Wizard</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navTables" role="button" aria-expanded="false" aria-controls="navTables">
+            <i data-feather="table"></i><span class="pk-nav__label">Tables</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navTables" data-bs-parent=".pk-nav">
+            <li><a href="tables-basic.html">Basic Tables</a></li>
+            <li><a href="tables-datatable.html">DataTables</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navCharts" role="button" aria-expanded="false" aria-controls="navCharts">
+            <i data-feather="pie-chart"></i><span class="pk-nav__label">Charts</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navCharts" data-bs-parent=".pk-nav">
+            <li><a href="charts-apex.html">ApexCharts</a></li>
+            <li><a href="charts-chartjs.html">Chart.js</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navIcons" role="button" aria-expanded="false" aria-controls="navIcons">
+            <i data-feather="feather"></i><span class="pk-nav__label">Icons</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navIcons" data-bs-parent=".pk-nav">
+            <li><a href="icons-feather.html">Feather</a></li>
+            <li><a href="icons-lucide.html">Lucide</a></li>
+            <li><a href="icons-bootstrap.html">Bootstrap Icons</a></li>
+            <li><a href="icons-remix.html">Remix Icons</a></li>
+            <li><a href="icons-tabler.html">Tabler Icons</a></li>
+            <li><a href="icons-phosphor.html">Phosphor</a></li>
+            <li><a href="icons-fontawesome.html">Font Awesome</a></li>
+            <li><a href="icons-flags.html">Flags</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="pk-nav__link" data-bs-toggle="collapse" href="#navMaps" role="button" aria-expanded="false" aria-controls="navMaps">
+            <i data-feather="map"></i><span class="pk-nav__label">Maps</span><i data-feather="chevron-right" class="pk-nav__arrow"></i>
+          </a>
+          <ul class="pk-nav__sub collapse" id="navMaps" data-bs-parent=".pk-nav">
+            <li><a href="maps-vector.html">Vector Map</a></li>
+            <li><a href="maps-leaflet.html">Leaflet</a></li>
+          </ul>
+        </li>
+
+        <li class="pk-nav__title">Help</li>
+        <li><a class="pk-nav__link" href="documentation.html"><i data-feather="book-open"></i><span class="pk-nav__label">Documentation</span></a></li>
+
+      </ul>
+    </div>
+
+    <div class="pk-sidebar__footer">
+      <div class="pk-promo">
+        <img src="assets/images/mascots/research-agent.svg" alt="">
+        <h6>Agent alerts</h6>
+        <p class="mb-2">Get pinged when a new AI agent visits your checkout.</p>
+        <a href="alerts.html" class="btn btn-dark btn-sm w-100">Set up alerts</a>
+      </div>
+    </div>
+  </aside>
+  <div class="pk-backdrop"></div>
+
+  <!-- ============================== MAIN ============================== -->
+  <div class="pk-main">
+    <!-- Header -->
+    <header class="pk-header">
+      <div class="pk-header__inner">
+        <button class="btn btn-light btn-icon" type="button" data-pk-toggle="sidebar" aria-label="Toggle sidebar"><i data-feather="menu"></i></button>
+
+        <div class="pk-search d-none d-md-block">
+          <i data-feather="search"></i>
+          <input type="search" class="form-control" placeholder="Search sessions, pages, agents…" aria-label="Search">
+          <kbd>Ctrl K</kbd>
+        </div>
+
+        <div class="pk-header__actions">
+          <div class="dropdown d-none d-lg-block me-1">
+            <button class="pk-site-switch dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="pk-live"></span> acme-store.test
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><h6 class="dropdown-header">Your websites</h6></li>
+              <li><a class="dropdown-item active" href="#"><i data-feather="globe"></i> acme-store.test</a></li>
+              <li><a class="dropdown-item" href="#"><i data-feather="globe"></i> docs.example</a></li>
+              <li><a class="dropdown-item" href="#"><i data-feather="globe"></i> blog.example</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="websites.html"><i data-feather="plus"></i> Add website</a></li>
+            </ul>
+          </div>
+
+          <button class="btn btn-ghost btn-icon" type="button" data-pk-toggle="theme" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Light / Dark"><i data-feather="moon"></i></button>
+          <button class="btn btn-ghost btn-icon d-none d-sm-inline-flex" type="button" data-pk-toggle="fullscreen" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Fullscreen"><i data-feather="maximize"></i></button>
+
+          <div class="dropdown">
+            <button class="btn btn-ghost btn-icon position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Notifications">
+              <i data-feather="bell"></i><span class="pk-notif-dot"></span>
+            </button>
+            <div class="dropdown-menu dropdown-menu-end p-0" style="width: 330px;">
+              <div class="d-flex align-items-center justify-content-between px-3 py-2 border-bottom" style="border-color: var(--pk-line-soft) !important;">
+                <b class="font-heading">Notifications</b><a href="alerts.html" class="fs-sm text-soft">View all</a>
+              </div>
+              <ul class="pk-feed px-3 py-1">
+                <li><span class="pk-feed__ico is-agent"><i data-feather="cpu"></i></span><div><p><b>New agent</b> reached checkout</p><small>2 min ago</small></div></li>
+                <li><span class="pk-feed__ico is-bot"><i data-feather="shield"></i></span><div><p>Bot spike on <b>/products</b></p><small>18 min ago</small></div></li>
+                <li><span class="pk-feed__ico is-human"><i data-feather="user"></i></span><div><p>Weekly report is ready</p><small>1 h ago</small></div></li>
+              </ul>
+            </div>
+          </div>
+
+          <button class="btn btn-ghost btn-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#pkCustomizer" aria-controls="pkCustomizer" aria-label="Theme settings"><i data-feather="settings"></i></button>
+
+          <div class="dropdown ms-1">
+            <button class="btn p-0 border-0 shadow-none" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account menu">
+              <span class="pk-avatar">SG</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><h6 class="dropdown-header">Signed in as<br><b class="text-ink">alex@acme-store.test</b></h6></li>
+              <li><a class="dropdown-item" href="profile.html"><i data-feather="user"></i> Profile</a></li>
+              <li><a class="dropdown-item" href="account-settings.html"><i data-feather="settings"></i> Settings</a></li>
+              <li><a class="dropdown-item" href="billing.html"><i data-feather="credit-card"></i> Billing</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="auth-login.html"><i data-feather="log-out"></i> Log out</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <main class="pk-content">
+      <div class="pk-container">
+
+        <div class="pk-page-head">
+          <div>
+            <h1>Swiper Slider</h1>
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="adv-sweetalert.html">Advanced UI</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Swiper Slider</li>
+              </ol>
+            </nav>
+            <p class="text-soft mb-0 mt-1">Every Swiper feature in one place: navigation, pagination, effects, thumbs, grid, parallax and more.</p>
+          </div>
+          <div class="d-flex gap-2 flex-wrap"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Default</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo10">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo10"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo10">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="default">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;default&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Navigation arrows</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo11">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo11"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo11">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="navigation">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    </div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;navigation&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Pagination bullets</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo12">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo12"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo12">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="pagination">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;pagination&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Dynamic bullets</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo13">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo13"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo13">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="dynamic">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/crawler.svg" alt="">Slide 7<small>Crawler</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/headless-script.svg" alt="">Slide 8<small>Headless Script</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;dynamic&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/crawler.svg&quot; alt=&quot;&quot;&gt;Slide 7&lt;small&gt;Crawler&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/headless-script.svg&quot; alt=&quot;&quot;&gt;Slide 8&lt;small&gt;Headless Script&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Progress bar</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo14">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo14"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo14">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="progress">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;progress&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Fraction</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo15">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo15"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo15">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="fraction">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;fraction&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Scrollbar</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo16">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo16"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo16">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="scrollbar">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    </div>
+                    <div class="swiper-scrollbar"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;scrollbar&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-scrollbar&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Vertical</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo17">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo17"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo17">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper pk-swiper-vertical" data-swiper="vertical">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper pk-swiper-vertical&quot; data-swiper=&quot;vertical&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Slides per view + space between</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo18">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo18"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo18">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="perview">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/crawler.svg" alt="">Slide 7<small>Crawler</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/headless-script.svg" alt="">Slide 8<small>Headless Script</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;perview&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/crawler.svg&quot; alt=&quot;&quot;&gt;Slide 7&lt;small&gt;Crawler&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/headless-script.svg&quot; alt=&quot;&quot;&gt;Slide 8&lt;small&gt;Headless Script&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Responsive breakpoints</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo19">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo19"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo19">
+                <p class="pk-demo__desc">1 slide on phones, 2 on tablets, 4 on desktop.</p>
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="responsive">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/crawler.svg" alt="">Slide 7<small>Crawler</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/headless-script.svg" alt="">Slide 8<small>Headless Script</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;responsive&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/crawler.svg&quot; alt=&quot;&quot;&gt;Slide 7&lt;small&gt;Crawler&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/headless-script.svg&quot; alt=&quot;&quot;&gt;Slide 8&lt;small&gt;Headless Script&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Centered + loop</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo20">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo20"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo20">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="centered">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/crawler.svg" alt="">Slide 7<small>Crawler</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/headless-script.svg" alt="">Slide 8<small>Headless Script</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;centered&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/crawler.svg&quot; alt=&quot;&quot;&gt;Slide 7&lt;small&gt;Crawler&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/headless-script.svg&quot; alt=&quot;&quot;&gt;Slide 8&lt;small&gt;Headless Script&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Autoplay</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo21">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo21"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo21">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="autoplay">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;autoplay&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Auto height</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo22">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo22"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo22">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="autoheight">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;autoheight&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Fade effect</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo23">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo23"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo23">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="fade">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;fade&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Cube effect</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo24">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo24"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo24">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="cube">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;cube&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Coverflow effect</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo25">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo25"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo25">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="coverflow">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/crawler.svg" alt="">Slide 7<small>Crawler</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/headless-script.svg" alt="">Slide 8<small>Headless Script</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;coverflow&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/crawler.svg&quot; alt=&quot;&quot;&gt;Slide 7&lt;small&gt;Crawler&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/headless-script.svg&quot; alt=&quot;&quot;&gt;Slide 8&lt;small&gt;Headless Script&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Flip effect</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo26">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo26"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo26">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="flip">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    </div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;flip&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Cards effect</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo27">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo27"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo27">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="d-flex justify-content-center w-100 py-3">
+                  <div class="swiper pk-swiper-cards" data-swiper="cards">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--tall bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--tall bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--tall bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--tall bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--tall bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--tall bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;d-flex justify-content-center w-100 py-3&quot;&gt;
+  &lt;div class=&quot;swiper pk-swiper-cards&quot; data-swiper=&quot;cards&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--tall bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--tall bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--tall bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--tall bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--tall bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--tall bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Creative effect</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo28">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo28"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo28">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="creative">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;creative&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Thumbs gallery</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo29">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo29"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo29">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="w-100">
+                  <div class="swiper mb-3" data-swiper="thumbs-main">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    </div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                  <div class="swiper pk-swiper-thumbs" data-swiper="thumbs">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;w-100&quot;&gt;
+  &lt;div class=&quot;swiper mb-3&quot; data-swiper=&quot;thumbs-main&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;swiper pk-swiper-thumbs&quot; data-swiper=&quot;thumbs&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Grid (2 rows)</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo30">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo30"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo30">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="grid">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-cream"><img src="assets/images/mascots/unnamed.svg" alt="">Slide 6<small>Unnamed</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-sky"><img src="assets/images/mascots/crawler.svg" alt="">Slide 7<small>Crawler</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card pk-slide-card--sm bg-peach"><img src="assets/images/mascots/headless-script.svg" alt="">Slide 8<small>Headless Script</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;grid&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-cream&quot;&gt;&lt;img src=&quot;assets/images/mascots/unnamed.svg&quot; alt=&quot;&quot;&gt;Slide 6&lt;small&gt;Unnamed&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/crawler.svg&quot; alt=&quot;&quot;&gt;Slide 7&lt;small&gt;Crawler&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card pk-slide-card--sm bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/headless-script.svg&quot; alt=&quot;&quot;&gt;Slide 8&lt;small&gt;Headless Script&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Parallax</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo31">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo31"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo31">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="swiper w-100" data-swiper="parallax" style="border-radius: var(--pk-radius); border: var(--pk-bw) solid var(--pk-line);">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide bg-sky p-4" style="min-height: 220px;"><h3 class="fw-800" data-swiper-parallax="-300">Humans</h3><p data-swiper-parallax="-200">Real people, clicking and scrolling.</p><img src="assets/images/mascots/chat-assistant.svg" width="70" alt="" data-swiper-parallax="-100"></div>
+                    <div class="swiper-slide bg-lilac p-4" style="min-height: 220px;"><h3 class="fw-800" data-swiper-parallax="-300">Agents</h3><p data-swiper-parallax="-200">AI assistants acting for a person.</p><img src="assets/images/mascots/browser-assistant.svg" width="70" alt="" data-swiper-parallax="-100"></div>
+                    <div class="swiper-slide bg-peach p-4" style="min-height: 220px;"><h3 class="fw-800" data-swiper-parallax="-300">Bots</h3><p data-swiper-parallax="-200">Scripts running on their own.</p><img src="assets/images/mascots/headless-script.svg" width="70" alt="" data-swiper-parallax="-100"></div>
+                  </div>
+                  <div class="swiper-pagination"></div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;swiper w-100&quot; data-swiper=&quot;parallax&quot; style=&quot;border-radius: var(--pk-radius); border: var(--pk-bw) solid var(--pk-line);&quot;&gt;
+  &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide bg-sky p-4&quot; style=&quot;min-height: 220px;&quot;&gt;&lt;h3 class=&quot;fw-800&quot; data-swiper-parallax=&quot;-300&quot;&gt;Humans&lt;/h3&gt;&lt;p data-swiper-parallax=&quot;-200&quot;&gt;Real people, clicking and scrolling.&lt;/p&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; width=&quot;70&quot; alt=&quot;&quot; data-swiper-parallax=&quot;-100&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide bg-lilac p-4&quot; style=&quot;min-height: 220px;&quot;&gt;&lt;h3 class=&quot;fw-800&quot; data-swiper-parallax=&quot;-300&quot;&gt;Agents&lt;/h3&gt;&lt;p data-swiper-parallax=&quot;-200&quot;&gt;AI assistants acting for a person.&lt;/p&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; width=&quot;70&quot; alt=&quot;&quot; data-swiper-parallax=&quot;-100&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide bg-peach p-4&quot; style=&quot;min-height: 220px;&quot;&gt;&lt;h3 class=&quot;fw-800&quot; data-swiper-parallax=&quot;-300&quot;&gt;Bots&lt;/h3&gt;&lt;p data-swiper-parallax=&quot;-200&quot;&gt;Scripts running on their own.&lt;/p&gt;&lt;img src=&quot;assets/images/mascots/headless-script.svg&quot; width=&quot;70&quot; alt=&quot;&quot; data-swiper-parallax=&quot;-100&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Lazy loading + keyboard + mousewheel</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo32">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo32"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo32">
+                <p class="pk-demo__desc">Use arrow keys or the mouse wheel.</p>
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="mousewheel">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 5<small>Test Runner</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;mousewheel&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Test Runner&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Zoom (double-click a slide)</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo33">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo33"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo33">
+                
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="zoom">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;zoom&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">Nested sliders</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo34">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo34"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo34">
+                <p class="pk-demo__desc">Swipe inside for the inner slider (vertical), arrows move the outer one.</p>
+                <div class="pk-demo__preview is-block">
+                <div class="swiper w-100" data-swiper="nested-outer">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <div class="swiper" data-swiper="nested-inner">
+                        <div class="swiper-wrapper">
+                        <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-yellow"><img src="assets/images/mascots/test-runner.svg" alt="">Slide 4<small>Outer slide 2</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 5<small>Outer slide 3</small></div></div>
+                  </div>
+                  <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;swiper w-100&quot; data-swiper=&quot;nested-outer&quot;&gt;
+  &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;
+      &lt;div class=&quot;swiper&quot; data-swiper=&quot;nested-inner&quot;&gt;
+        &lt;div class=&quot;swiper-wrapper&quot;&gt;
+        &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-yellow&quot;&gt;&lt;img src=&quot;assets/images/mascots/test-runner.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Outer slide 2&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 5&lt;small&gt;Outer slide 3&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card pk-demo h-100">
+              <div class="card-header">
+                <h5 class="card-title">RTL ready</h5>
+                <div class="pk-segmented pk-demo__tabs" role="tablist">
+                  <button type="button" class="active" data-demo-tab="preview" aria-controls="demo35">Preview</button>
+                  <button type="button" data-demo-tab="code" aria-controls="demo35"><i data-feather="code" width="14"></i> Code</button>
+                </div>
+              </div>
+              <div class="card-body" id="demo35">
+                <p class="pk-demo__desc">Switch direction to RTL in the Theme Customizer; Swiper follows.</p>
+                <div class="pk-demo__preview is-block">
+                <div class="pk-swiper-wrap w-100">
+                  <div class="swiper " data-swiper="rtl">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-sky"><img src="assets/images/mascots/chat-assistant.svg" alt="">Slide 1<small>Chat Assistant</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-peach"><img src="assets/images/mascots/research-agent.svg" alt="">Slide 2<small>Research Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-mint"><img src="assets/images/mascots/shopping-agent.svg" alt="">Slide 3<small>Shopping Agent</small></div></div>
+                    <div class="swiper-slide"><div class="pk-slide-card  bg-lilac"><img src="assets/images/mascots/browser-assistant.svg" alt="">Slide 4<small>Browser Assistant</small></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+                  </div>
+                </div>
+                </div>
+                <div class="pk-demo__code" hidden>
+                  <button type="button" class="btn btn-light btn-sm pk-demo__copy" data-demo-copy><i data-feather="copy"></i> Copy</button>
+                  <pre><code class="language-markup">&lt;div class=&quot;pk-swiper-wrap w-100&quot;&gt;
+  &lt;div class=&quot;swiper &quot; data-swiper=&quot;rtl&quot;&gt;
+    &lt;div class=&quot;swiper-wrapper&quot;&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-sky&quot;&gt;&lt;img src=&quot;assets/images/mascots/chat-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 1&lt;small&gt;Chat Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-peach&quot;&gt;&lt;img src=&quot;assets/images/mascots/research-agent.svg&quot; alt=&quot;&quot;&gt;Slide 2&lt;small&gt;Research Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-mint&quot;&gt;&lt;img src=&quot;assets/images/mascots/shopping-agent.svg&quot; alt=&quot;&quot;&gt;Slide 3&lt;small&gt;Shopping Agent&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-slide&quot;&gt;&lt;div class=&quot;pk-slide-card  bg-lilac&quot;&gt;&lt;img src=&quot;assets/images/mascots/browser-assistant.svg&quot; alt=&quot;&quot;&gt;Slide 4&lt;small&gt;Browser Assistant&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;swiper-pagination&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;swiper-button-prev&quot;&gt;&lt;/div&gt;&lt;div class=&quot;swiper-button-next&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pk-footer">
+      <div class="pk-footer__inner">
+        <span>© <span data-year></span> Peekora. All rights reserved.</span>
+        <span>Made with ♥ by <a href="#">KPSTechZone07</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating customizer button -->
+  <button class="btn btn-primary pk-cz-toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#pkCustomizer" aria-controls="pkCustomizer" aria-label="Open theme customizer"><i data-feather="settings"></i></button>
+
+  <!-- ============================== THEME CUSTOMIZER ============================== -->
+  <div class="offcanvas offcanvas-end pk-customizer" tabindex="-1" id="pkCustomizer" aria-labelledby="pkCustomizerLabel">
+    <div class="offcanvas-header">
+      <div>
+        <h5 id="pkCustomizerLabel">Theme Customizer</h5>
+        <p>Changes are saved in this browser.</p>
+      </div>
+      <button type="button" class="btn btn-light btn-icon btn-sm" data-bs-dismiss="offcanvas" aria-label="Close"><i data-feather="x"></i></button>
+    </div>
+
+    <div class="offcanvas-body">
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Color mode</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-theme" data-setting="theme" value="light"><span><i data-feather="sun"></i>Light</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-theme" data-setting="theme" value="dark"><span><i data-feather="moon"></i>Dark</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Font family</div>
+        <div class="pk-cz-options pk-cz-options--3">
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="bricolage"><span><b class="pk-cz-font-sample" style="font-family: 'Bricolage Grotesque'">Aa</b><span class="pk-cz-font-name">Bricolage</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="outfit"><span><b class="pk-cz-font-sample" style="font-family: 'Outfit'">Aa</b><span class="pk-cz-font-name">Outfit</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="poppins"><span><b class="pk-cz-font-sample" style="font-family: 'Poppins'">Aa</b><span class="pk-cz-font-name">Poppins</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="nunito"><span><b class="pk-cz-font-sample" style="font-family: 'Nunito'">Aa</b><span class="pk-cz-font-name">Nunito</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="fredoka"><span><b class="pk-cz-font-sample" style="font-family: 'Fredoka'">Aa</b><span class="pk-cz-font-name">Fredoka</span></span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-font" data-setting="font" value="space"><span><b class="pk-cz-font-sample" style="font-family: 'Space Grotesk'">Aa</b><span class="pk-cz-font-name">Space</span></span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Font size</div>
+        <div class="pk-cz-options pk-cz-options--3">
+          <label class="pk-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="14"><span>Small</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="15"><span>Default</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="16"><span>Large</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Primary color</div>
+        <div class="pk-cz-options pk-cz-options--colors">
+          <label class="pk-cz-option pk-cz-swatch" title="Orange"><input type="radio" name="cz-primary" data-setting="primary" value="orange"><span><i style="background:#F26A3D"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Pink"><input type="radio" name="cz-primary" data-setting="primary" value="pink"><span><i style="background:#FF5C8A"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Yellow"><input type="radio" name="cz-primary" data-setting="primary" value="yellow"><span><i style="background:#FFC83D"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Green"><input type="radio" name="cz-primary" data-setting="primary" value="green"><span><i style="background:#3CC57A"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Blue"><input type="radio" name="cz-primary" data-setting="primary" value="blue"><span><i style="background:#5B8FF0"></i></span></label>
+          <label class="pk-cz-option pk-cz-swatch" title="Purple"><input type="radio" name="cz-primary" data-setting="primary" value="purple"><span><i style="background:#A57CFF"></i></span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Direction</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-dir" data-setting="dir" value="ltr"><span><i data-feather="align-left"></i>LTR</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-dir" data-setting="dir" value="rtl"><span><i data-feather="align-right"></i>RTL</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Border thickness</div>
+        <div class="pk-cz-options pk-cz-options--3">
+          <label class="pk-cz-option"><input type="radio" name="cz-border" data-setting="border" value="1"><span>Thin</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-border" data-setting="border" value="2"><span>Regular</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-border" data-setting="border" value="3"><span>Bold</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Offset shadow</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-shadow" data-setting="shadow" value="on"><span>On</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-shadow" data-setting="shadow" value="off"><span>Off</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Corner radius</div>
+        <div class="pk-cz-options pk-cz-options--3">
+          <label class="pk-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="sharp"><span>Sharp</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="soft"><span>Soft</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="round"><span>Round</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Sidebar color</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-sidebar" data-setting="sidebar" value="light"><span>Light</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-sidebar" data-setting="sidebar" value="dark"><span>Dark</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Sidebar size</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-sidebar-size" data-setting="sidebarSize" value="full"><span>Full</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-sidebar-size" data-setting="sidebarSize" value="compact"><span>Compact</span></label>
+        </div>
+      </div>
+
+      <div class="pk-cz-group">
+        <div class="pk-cz-group__title">Layout width</div>
+        <div class="pk-cz-options">
+          <label class="pk-cz-option"><input type="radio" name="cz-layout" data-setting="layout" value="fluid"><span>Fluid</span></label>
+          <label class="pk-cz-option"><input type="radio" name="cz-layout" data-setting="layout" value="boxed"><span>Boxed</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="offcanvas-footer">
+      <button type="button" class="btn btn-light" data-pk-reset><i data-feather="rotate-ccw"></i> Reset</button>
+      <button type="button" class="btn btn-dark" data-bs-dismiss="offcanvas">Done</button>
+    </div>
+  </div>
+  <!-- Scripts -->
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/feather/feather.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/prismjs/prism.js"></script>
+  <script src="assets/js/pages/ui-demo.js"></script>
+  <script src="assets/js/pages/ui-advanced.js"></script>
+</body>
+
+<!-- Mirrored from https://peekora.vercel.app/adv-swiper.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 20:34:04 GMT -->
+</html>
